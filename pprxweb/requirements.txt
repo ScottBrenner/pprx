@@ -24,7 +24,7 @@ joblib==1.4.2
     # via scikit-learn
 mysqlclient==2.2.4
     # via -r requirements.in
-numpy==1.26.3
+numpy==2.2.6
     # via
     #   -r requirements.in
     #   cir-model
@@ -52,8 +52,6 @@ threadpoolctl==3.5.0
     # via scikit-learn
 typing-extensions==4.4.0
     # via -r requirements.in
-tzdata==2025.2
-    # via django
 urllib3==2.5.0
     # via
     #   -r requirements.in
